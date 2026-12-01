@@ -1,3 +1,4 @@
 User-agent: *
-Disallow: /404.html
-Sitemap: https://Guillermo-Mora.github.io/sitemap.xml
+Allow: /
+
+Sitemap: https://guillermo-mora.github.io/sitemap-index.xml
